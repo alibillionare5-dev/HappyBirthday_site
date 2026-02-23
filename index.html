@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Minsa ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: #000083; /* Dark red background */
+        font-family: 'Segoe UI', sans-serif;
+        color: pink;
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+    /* Falling Petals Animation */
+    .petal {
+        position: fixed;
+        top: -50px;
+        width: 20px;
+        height: 20px;
+        background: radial-gradient(circle, pink 80%, red 20%);
+        border-radius: 50%;
+        opacity: 0.8;
+        animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+        to {
+            transform: translateY(100vh) rotate(360deg);
+        }
+    }
+
+    /* Roses in Corners */
+    .corner-rose {
+        position: fixed;
+        width: 120px;
+    }
+
+    .top-left { top: 0; left: 0; }
+    .top-right { top: 0; right: 0; }
+    .bottom-left { bottom: 0; left: 0; }
+    .bottom-right { bottom: 0; right: 0; }
+
+    /* Headings */
+    h1 {
+        font-size: 60px;
+        margin-top: 100px;
+        font-weight: bold;
+    }
+
+    h2 {
+        font-size: 30px;
+        font-weight: cursive;
+    }
+
+    .cake {
+        margin-top: 30px;
+        width: 250px;
+        animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+        from { filter: drop-shadow(0 0 10px yellow); }
+        to { filter: drop-shadow(0 0 30px orange); }
+    }
+
+    .paragraph-space {
+        margin: 40px auto;
+        width: 70%;
+        min-height: 100px;
+        border: 2px dashed white;
+        padding: 20px;
+    }
+
+    .gallery {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin: 40px;
+    }
+
+    .photo-box {
+        width: 150px;
+        height: 150px;
+        border: 3px solid white;
+        background: rgba(0, 0, 139);
+    }
+
+    footer {
+        margin: 50px 0;
+        min-height: 100px;
+        border-top: 2px dashed white;
+        padding-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+
+
+
+
+<!-- Headings -->
+<h1><b>Happy Birthday Minsa</b></h1>
+<h2><b>Wish you happiest birthday Minsa</b></h2>
+
+<!-- Paragraph Section -->
+<div class="paragraph-space" contenteditable="true">
+Minsa first of all wish u happiest birthday,ALLAH apko hamesha khush rakhe,apki sari khowahishaat puri krdy or
+mere hissy k khushiyaan bhi apko dede.Minsa you cannot imagine how much i love you,ur the most beutiful
+desi car girl i have ever seen (MASHALLAH).Minsa thnk u for giving me some of the most beutiful
+memories of my life.Thnk u for everything and sorry agr meri koi baat apko buri lagi hoye.
+Once again wish u HAPPIEST BIRTHDAY. Kabhi zaroorat padhe tu yaaad kr lena mai sirf
+apka hi hun mere se jitna hoa utni help krounga apki.luv you ❤️
+</div>
+
+<!-- Photo Gallery -->
+<div class="gallery">
+    <div class="photo-box" contenteditable="true"> <img src="Minsaa.jpg" width="300"> </div>
+    <div class="photo-box" contenteditable="true"> <img src="Minsa.jpg" width="300"> </div>
+    <div class="photo-box" contenteditable="true"> <img src="Fit.jpg" width="300"> </div>
+    <div class="photo-box" contenteditable="true"> <img src="Eyes.jpg" width="300"> </div>
+</div>
+
+<!-- Final Paragraph -->
+<footer contenteditable="true">
+Minsa always take care of yourself 
+or ap har haal mai mujhe itni 
+peyaari lagti hain MASHALLAH.❤️
+</footer>
+
+<script>
+    // Create Falling Petals
+    function createPetal() {
+        const petal = document.createElement("div");
+        petal.classList.add("petal");
+        petal.style.left = Math.random() * window.innerWidth + "px";
+        petal.style.animationDuration = (Math.random() * 3 + 2) + "s";
+        document.body.appendChild(petal);
+
+        setTimeout(() => {
+            petal.remove();
+        }, 5000);
+    }
+
+    setInterval(createPetal, 300);
+</script>
+
+</body>
+</html>
